@@ -10,9 +10,9 @@ To write a program to implement the Decision Tree Classifier Model for Predictin
 ## Algorithm
 
 1. Load the employee dataset and preprocess it by encoding categorical data.
-2.Split the dataset into training and testing sets.
-3.Train a Decision Tree Classifier using the training data.
-4.Predict employee churn and evaluate the model performance.
+2. Split the dataset into training and testing sets.
+3. Train a Decision Tree Classifier using the training data.
+4. Predict employee churn and evaluate the model performance.
 
 ## Program:
 ```
